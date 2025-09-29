@@ -1,0 +1,17 @@
+[project]
+name = "pilot-openai-agent-sdk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.109.1",
+    "openai-agents>=0.2.9",
+    "langfuse>=2.0.0",
+    "nest-asyncio>=1.6.0",
+    "pydantic-ai[logfire]>=1.0.10",
+    "ddtrace>=3.15.0",
+    "langgraph>=0.6.8",
+    "langchain-openai>=0.3.34",
+    "langchain-core>=0.3.77",
+]
